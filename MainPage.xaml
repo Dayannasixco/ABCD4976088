@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ABCD4976088.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+        Padding="30,0"
+        Spacing="25">
+
+            <Entry x:Name="EntryA"
+            Placeholder="Ingresa el número A (Entero)"
+            Keyboard="Numeric" />
+            <Entry x:Name="EntryB"
+            Placeholder="Ingresa el número B (Entero)"
+            Keyboard="Numeric" />
+            <Entry x:Name="EntryC"
+            Placeholder="Ingresa el número C (Entero)"
+            Keyboard="Numeric" />
+            <Entry x:Name="EntryD"
+            Placeholder="Ingresa el número D (Entero)"
+            Keyboard="Numeric" />
+
+            <Button
+            x:Name="InvertirBtn"
+            Text="Invertir Orden"
+           Clicked="InvertirBtn_Clicked"
+            HorizontalOptions="Center" />
+
+            <Label x:Name="LabelResultadoInverso"
+            Text="Resultado inverso aparecerá aquí."
+            FontSize="20"
+            HorizontalOptions="Center" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
